@@ -19,7 +19,7 @@ export function pageMetadata({
   const socialTitle = absolute ? title : `${title} | ${site.shortName}`
 
   return {
-    title: absolute ? { absolute: title } : title,
+    title: { absolute: site.name },
     description,
     keywords: keywords ? [...keywords] : undefined,
     alternates: { canonical: url },

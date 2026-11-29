@@ -28,8 +28,7 @@ const display = Fraunces({
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
   title: {
-    default: "Edmonton Fences, Decks, Basements & Yards",
-    template: `%s | ${site.shortName}`,
+    absolute: site.name,
   },
   description: site.description,
   applicationName: site.name,

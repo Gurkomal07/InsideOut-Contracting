@@ -96,17 +96,17 @@ export function SiteHeader({
   return (
     <>
       <header className="sticky top-0 z-50 text-slate-900">
-        <div className="border-b border-slate-800 bg-slate-900 text-[11px] text-slate-200 sm:text-xs">
+        <div className="hidden border-b border-slate-800 bg-slate-900 text-[11px] text-slate-200 sm:text-xs lg:block">
           <div className="mx-auto max-w-[100rem] px-5 py-2 sm:px-8 lg:px-12 lg:grid lg:grid-cols-3 lg:items-center lg:gap-4 lg:py-1.5">
             <p className="hidden leading-snug sm:block">
               Licensed & insured · WCB covered
             </p>
             <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 lg:contents">
-              <p className="leading-snug lg:text-center">
+              <p className="hidden leading-snug sm:block lg:text-center">
                 Monday–Saturday, 8 a.m.–8 p.m. · Sunday closed
               </p>
               <a
-                className="inline-flex min-h-11 items-center font-semibold text-white hover:text-amber-300 lg:min-h-0 lg:justify-end"
+                className="ml-auto inline-flex min-h-11 items-center font-semibold text-white hover:text-amber-300 sm:ml-0 lg:min-h-0 lg:justify-end"
                 href={site.phone.href}
               >
                 Call {site.phone.display}
@@ -137,6 +137,16 @@ export function SiteHeader({
           </Link>
 
           <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">
+            <Link
+              href="/"
+              className="rounded-md px-3 py-2 text-sm font-medium text-slate-800 transition duration-200 ease-out hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600"
+              onClick={(event) => {
+                event.preventDefault()
+                go("/")
+              }}
+            >
+              Home
+            </Link>
             <div className="relative" ref={servicesRef}>
               <button
                 type="button"
@@ -282,14 +292,14 @@ export function SiteHeader({
           <div id="mobile-menu" className="menu-in border-t border-slate-200 bg-white text-slate-900 lg:hidden">
             <div className="max-h-[calc(100dvh-13.25rem)] space-y-6 overflow-y-auto overscroll-contain px-5 py-5 pb-6 sm:px-8 lg:px-12">
               <Link
-                href="/contact"
-                className={buttonClass("primary", "w-full")}
+                href="/"
+                className="inline-flex min-h-11 items-center text-xs font-semibold tracking-[0.18em] text-amber-700 uppercase"
                 onClick={(event) => {
                   event.preventDefault()
-                  go("/contact")
+                  go("/")
                 }}
               >
-                Get a Free Quote
+                Home
               </Link>
               <div>
                 <p className="text-xs font-semibold tracking-[0.18em] text-amber-700 uppercase">Services</p>

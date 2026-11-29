@@ -33,7 +33,7 @@ export const site = {
 } as const
 
 export function getSiteUrl() {
-  const raw = process.env.NEXT_PUBLIC_SITE_URL ?? "https://alderandacre.ca"
+  const raw = process.env.NEXT_PUBLIC_SITE_URL?.trim() || "http://localhost:4731"
   return raw.replace(/\/$/, "")
 }
 

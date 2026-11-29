@@ -49,7 +49,7 @@ const cityCardPhotos: Record<string, { src: string; alt: string }> = {
 }
 
 export const metadata = pageMetadata({
-  title: `Edmonton Fences, Decks, Suites & Landscaping | ${site.shortName}`,
+  title: `${site.name} | Edmonton Fences, Decks, Suites & Landscaping`,
   description: site.description,
   path: "/",
   absolute: true,

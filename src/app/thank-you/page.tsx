@@ -6,7 +6,7 @@ import { guides } from "@/data/guides"
 import { site } from "@/lib/site"
 
 export const metadata: Metadata = {
-  title: "Estimate request received",
+  title: { absolute: site.name },
   robots: { index: false, follow: false },
 }
 
